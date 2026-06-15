@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "amount": 500.0,
+        "category": "200",
+        "description": "hi",
+        "date": "2026-06-15"
+    },
+    {
+        "id": 2,
+        "amount": 500.0,
+        "category": "200",
+        "description": "hi",
+        "date": "2026-06-15"
+    },
+    {
+        "id": 3,
+        "amount": 22.0,
+        "category": "shoes",
+        "description": "best",
+        "date": "2026-06-15"
+    }
+]
